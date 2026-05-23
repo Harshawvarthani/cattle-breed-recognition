@@ -1,0 +1,13 @@
+path: data
+train: processed/train
+val: processed/val
+test: processed/test
+
+nc: 6
+names:
+  - gir
+  - murrah_buffalo
+  - sahiwal
+  - nili_ravi
+  - tharparkar
+  - surti_buffalo
